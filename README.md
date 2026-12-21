@@ -6,6 +6,13 @@
 
 給學校註冊組／獎學金承辦人使用的獎學金管理工具：依學期登打各項獎學金名單、依班級查詢、維護獎學金名額與金額、申請條件與發放進度，並匯出學生簽名的印領清冊。
 
+## 教學影片
+
+- [線上版安裝影片](https://github.com/user-attachments/assets/049316f4-7edd-4273-960d-3833f40429bf)（約 2 分鐘）
+- [操作影片](https://github.com/user-attachments/assets/44836abe-78d2-4f13-896f-d1af62b32813)（約 2 分鐘）
+- [導師查詢示範影片](https://github.com/user-attachments/assets/58579b10-a944-4bc8-adc7-a0f7ac20adb0)（以民雄國中為例）
+- 影片與分享包下載：[Releases](https://github.com/lcc1016/scholarship-management-system/releases)
+
 ## 兩種版本
 
 - **離線版（個人使用）**：單一 HTML 檔，雙擊就能用，不需網路與帳號，資料存在自己電腦的瀏覽器，可匯出／匯入備份 JSON。
